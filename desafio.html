@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Biografia de Ada Lovelace, considerada a primeira programadora da história.">
+    <title>Ada Lovelace - WikiDev</title>
+    <style>
+        /* CSS Básico para melhorar o layout (como pedido no desafio) */
+        :root {
+            --primary-color: #333;
+            --link-color: #0066cc;
+            --bg-color: #f8f9fa;
+            --content-bg: #ffffff;
+            --border-color: #a2a9b1;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            background-color: var(--bg-color);
+            color: var(--primary-color);
+        }
+
+        /* Cabeçalho Semântico */
+        header {
+            background-color: #fff;
+            border-bottom: 1px solid var(--border-color);
+            padding: 1rem 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            font-family: 'Times New Roman', serif;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 15px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--primary-color);
+        }
+
+        /* Layout Principal com Grid */
+        .container {
+            max-width: 1200px;
+            margin: 20px auto;
+            display: grid;
+            grid-template-columns: 3fr 1fr; /* Conteúdo vs Barra Lateral */
+            gap: 30px;
+            padding: 0 20px;
+        }
+
+        /* Artigo Principal */
+        main article {
+            background: var(--content-bg);
+            padding: 2rem;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+
+        h1 {
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 10px;
+            font-size: 2.5rem;
+        }
+
+        h2 {
+            border-bottom: 1px solid #eee;
+            margin-top: 1.5rem;
+        }
+
+        /* Barra Lateral (Aside) - O "Infobox" da Wikipedia */
+        aside {
+            background: #f8f9fa;
+            border: 1px solid var(--border-color);
+            padding: 15px;
+            height: fit-content;
+            font-size: 0.9rem;
+        }
+
+        .infobox-image {
+            width: 100%;
+            height: auto;
+            border: 1px solid #ccc;
+            margin-bottom: 10px;
+        }
+
+        .infobox-data {
+            margin-bottom: 8px;
+        }
+        
+        .infobox-label {
+            font-weight: bold;
+        }
+
+        /* Rodapé Semântico */
+        footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            border-top: 1px solid var(--border-color);
+            font-size: 0.8rem;
+        }
+
+        /* Responsividade básica */
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header role="banner">
+        <div class="logo">WikiDev 📚</div>
+        <nav role="navigation" aria-label="Menu principal">
+            <ul>
+                <li><a href="#">Artigo</a></li>
+                <li><a href="#">Discussão</a></li>
+                <li><a href="#">Ler</a></li>
+                <li><a href="#">Editar</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <main role="main">
+            <article>
+                <header>
+                    <h1>Ada Lovelace</h1>
+                    <p><em>Matemática e escritora inglesa, reconhecida por ter escrito o primeiro algoritmo para ser processado por uma máquina.</em></p>
+                </header>
+
+                <section aria-labelledby="biografia">
+                    <h2 id="biografia">Biografia</h2>
+                    <p><strong>Augusta Ada King</strong>, Condessa de Lovelace (nascida Byron; 10 de dezembro de 1815 — 27 de novembro de 1852), atualmente conhecida como <strong>Ada Lovelace</strong>, foi uma matemática e escritora inglesa.</p>
+                    <p>Ela é reconhecida principalmente por seu trabalho na "Máquina Analítica" de Charles Babbage. Entre suas notas sobre a máquina, encontra-se o que é considerado o primeiro algoritmo destinado a ser processado por uma máquina, fazendo dela a primeira programadora de computadores da história.</p>
+                </section>
+
+                <section aria-labelledby="legado">
+                    <h2 id="legado">Legado</h2>
+                    <p>A linguagem de programação <strong>Ada</strong> foi criada em sua homenagem pelo Departamento de Defesa dos Estados Unidos. Além disso, o dia 13 de outubro é celebrado como o <em>Ada Lovelace Day</em>, uma data para comemorar as conquistas de mulheres nas áreas de ciência, tecnologia, engenharia e matemática.</p>
+                </section>
+                
+                <section aria-labelledby="referencias">
+                    <h2 id="referencias">Links Úteis</h2>
+                    <ul>
+                        <li><a href="https://pt.wikipedia.org/wiki/Ada_Lovelace" target="_blank" rel="noopener noreferrer">Wikipedia Original</a></li>
+                        <li><a href="https://github.com/digitalinnovationone/trilha-html-modulo-3" target="_blank" rel="noopener noreferrer">Repositório do Desafio</a></li>
+                    </ul>
+                </section>
+            </article>
+        </main>
+
+        <aside role="complementary" aria-label="Ficha técnica de Ada Lovelace">
+            <div style="text-align: center; margin-bottom: 10px;"><strong>Ada Lovelace</strong></div>
+            
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Ada_Lovelace_portrait.jpg/220px-Ada_Lovelace_portrait.jpg" alt="Retrato pintado de Ada Lovelace vestindo um vestido de gala do século 19" class="infobox-image">
+            
+            <div class="infobox-data">
+                <span class="infobox-label">Nascimento:</span><br>
+                10 de dezembro de 1815<br>
+                Londres, Reino Unido
+            </div>
+            
+            <div class="infobox-data">
+                <span class="infobox-label">Morte:</span><br>
+                27 de novembro de 1852 (36 anos)
+            </div>
+
+            <div class="infobox-data">
+                <span class="infobox-label">Conhecida por:</span><br>
+                Primeira programadora da história, Máquina Analítica
+            </div>
+        </aside>
+    </div>
+
+    <footer role="contentinfo">
+        <p>Este site é um projeto educacional recriando a estrutura da Wikipedia.</p>
+        <p>&copy; 2024 Trilha HTML DIO.</p>
+    </footer>
+
+</body>
+</html>
